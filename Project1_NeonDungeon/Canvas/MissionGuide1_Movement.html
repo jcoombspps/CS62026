@@ -1,0 +1,87 @@
+<html><head>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: auto; padding: 2em; color: #333; }
+        h2 { margin-top: 1em; }
+        .alert { padding: 15px; margin-bottom: 20px; border: 1px solid #bce8f1; border-radius: 4px; background-color: #d9edf7; color: #31708f; }
+    </style>
+    </head><body><p><span style="background-color: #bfedd2;"><strong>Lesson Overview Template: Lesson 1 The Explorer&nbsp;</strong></span></p>
+<hr />
+<p><span style="background-color: #eccafa;"><strong><span style="font-size: 10pt; background-color: #eccafa;">Objective:&nbsp; &nbsp;</span></strong></span><span style="font-family: inherit; font-size: 1rem;">Create a top-down player character that moves in response to WASD or Arrow keys. This is the foundation of your roguelite adventure!</span></p>
+<p><span style="background-color: #c2e0f4;"><strong><span style="font-size: 10pt; background-color: #c2e0f4;">Students will be successful when:</span></strong></span></p>
+<div>
+    <div><span>[ ] Player moves up, down, left, right.</span></div>
+    <div><span>[ ] Player has a unique sprite/visual from your research.</span></div>
+    <div><span>[ ] Rigidbody `Gravity Scale` is confirmed as 0.</span></div>
+</div>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<h2>🛠️ Mission Steps</h2>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h3>1. Setup the Sprite</h3>
+<p>Create a simple square or circle in your Unity scene to represent your player. Name it "Player".</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h3>2. Add Physics</h3>
+<p>We need the Unity physics engine to handle movement, but without gravity pulling our player "down" off the screen.</p>
+<p>&nbsp;</p>
+<ul>
+    <li>Attach a <code>Rigidbody2D</code> component to your Player.</li>
+    <li>Set <code>Gravity Scale</code> to 0.</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h3>3. C# Scripting: The Brains</h3>
+<p>Create a new script called <code>PlayerMovement</code>.</p>
+<p>&nbsp;</p>
+<ul>
+    <li><strong>Input</strong>: Use <code>Input.GetAxisRaw("Horizontal")</code> and `Input.GetAxisRaw("Vertical")` to capture key presses.</li>
+    <li><strong>Physics Update</strong>: Apply movement using <code>rb.velocity</code> inside the `FixedUpdate` method for the smoothest results.</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>> [!TIP]</p>
+<p>> <strong>Research Challenge</strong>: How do you make the player move at a consistent speed even when moving diagonally? (Hint: Look up "Vector normalization").</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<h2>🎨 Customize Your Flavor</h2>
+<p>Don't settle for a boring square! Make this game your own.</p>
+<p>&nbsp;</p>
+<ul>
+    <li><strong>The Theme</strong>: Is your player a neon-lit hacker? A dungeon crawler? A lost soul?</li>
+    <li><strong>The Assets</strong>: Browse the <a href="https://assetstore.unity.com/">Unity Asset Store</a> or <a href="https://itch.io/game-assets/free/tag-2d">itch.io</a> for a "Top-Down Character" sprite. Swap your square for this asset today!</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<h2>📚 Help & Research (Unity 6)</h2>
+<ul>
+    <li><a href="https://www.youtube.com/watch?v=knEknQAHYdL">Unity 6: Top-Down Movement (Video)</a></li>
+    <li><a href="https://unity.com/blog/2d-character-controller-unity-input-system">Handling 2D Movement in Unity 6</a></li>
+</ul>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p></body></html>

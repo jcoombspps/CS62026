@@ -1,0 +1,75 @@
+<html><head>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: auto; padding: 2em; color: #333; }
+        h2 { margin-top: 1em; }
+        .alert { padding: 15px; margin-bottom: 20px; border: 1px solid #bce8f1; border-radius: 4px; background-color: #d9edf7; color: #31708f; }
+    </style>
+    </head><body><p><span style="background-color: #bfedd2;"><strong>Lesson Overview Template: Lesson 3 The Sentinels&nbsp;</strong></span></p>
+<hr />
+<p><span style="background-color: #eccafa;"><strong><span style="font-size: 10pt; background-color: #eccafa;">Objective:&nbsp; &nbsp;</span></strong></span><span style="font-family: inherit; font-size: 1rem;">Create an intelligent enemy that stands guard until the player approaches, then begins a relentless chase.</span></p>
+<p><span style="background-color: #c2e0f4;"><strong><span style="font-size: 10pt; background-color: #c2e0f4;">Students will be successful when:</span></strong></span></p>
+<div>
+    <div><span>[ ] Enemy stays still when the player is far away.</span></div>
+    <div><span>[ ] Enemy has a clear visual personality (Custom sprite).</span></div>
+    <div><span>[ ] Enemy stops or returns to idle if it loses the player.</span></div>
+</div>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<h2>🛠️ Mission Steps</h2>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h3>1. The Enemy Brain</h3>
+<p>Create an <code>EnemyAI</code> script using a <strong>State Machine</strong> pattern.</p>
+<ul>
+    <li><strong>States</strong>: Use an <code>enum</code> to define `Idle` and `Chase`.</li>
+    <li><strong>Detection</strong>: Use <code>Vector2.Distance</code> to calculate how far the player is from the enemy.</li>
+    <li><strong>Switching</strong>: If the player enters the <code>chaseRange</code>, change the state to `Chase`.</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h3>2. Movement</h3>
+<p>When in the <code>Chase</code> state, use `Vector2.MoveTowards` to glide the enemy toward the player's current position.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>> [!TIP]</p>
+<p>> <strong>Research Challenge</strong>: How can you use <code>Gizmos.DrawWireSphere</code> to visualize the chase range in the Unity Editor?</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<h2>🎨 Customize Your Flavor</h2>
+<ul>
+    <li><strong>Enemy Design</strong>: What is hunting your player? A glitch in the system? A skeletons?</li>
+    <li><strong>Transitions</strong>: Can you add a simple animation (scale up/down) when they switch from Idle to Chase?</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<h2>📚 Help & Research (Unity 6)</h2>
+<ul>
+    <li><a href="https://www.youtube.com/watch?v=G99sxBoTLo3">Unity 6: Simple AI Behavior Graph</a></li>
+    <li><a href="https://unity.com/blog/engine/ai-state-machines-vs-behavior-trees">State Machines vs Behavior Trees</a></li>
+</ul>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p></body></html>

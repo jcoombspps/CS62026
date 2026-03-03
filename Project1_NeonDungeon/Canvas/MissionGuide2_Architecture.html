@@ -1,0 +1,76 @@
+<html><head>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; max-width: 800px; margin: auto; padding: 2em; color: #333; }
+        h2 { margin-top: 1em; }
+        .alert { padding: 15px; margin-bottom: 20px; border: 1px solid #bce8f1; border-radius: 4px; background-color: #d9edf7; color: #31708f; }
+    </style>
+    </head><body><p><span style="background-color: #bfedd2;"><strong>Lesson Overview Template: Lesson 2 The Architect&nbsp;</strong></span></p>
+<hr />
+<p><span style="background-color: #eccafa;"><strong><span style="font-size: 10pt; background-color: #eccafa;">Objective:&nbsp; &nbsp;</span></strong></span><span style="font-family: inherit; font-size: 1rem;">Write a script that creates a unique, randomized layout of rooms every time the game starts. No two runs should be the same!</span></p>
+<p><span style="background-color: #c2e0f4;"><strong><span style="font-size: 10pt; background-color: #c2e0f4;">Students will be successful when:</span></strong></span></p>
+<div>
+    <div><span>[ ] Multiple rooms spawn instantly on Play.</span></div>
+    <div><span>[ ] Your rooms look like a specific environment (Dungeon, Space, etc.).</span></div>
+    <div><span>[ ] Rooms are spaced out enough to not overlap weirdly.</span></div>
+</div>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<h2>🛠️ Mission Steps</h2>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h3>1. Create a Room Prefab</h3>
+<p>Design a small environment (e.g., 10x10 units) and save it as a Prefab. This will be the building block of your dungeon.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<h3>2. Dungeon Generator Script</h3>
+<p>Create a script called <code>DungeonGenerator</code>.</p>
+<ul>
+    <li>Create a <code>List<Vector2></code> to store positions.</li>
+    <li>Use a <code>for</code> loop to run 5-10 times.</li>
+    <li>Inside the loop, pick a random direction (Up, Down, Left, Right).</li>
+    <li><code>Instantiate</code> the room prefab at the new position.</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>> [!TIP]</p>
+<p>> <strong>Research Challenge</strong>: How do you prevent two rooms from spawning in the exact same spot? (Hint: Check if the list <code>Contains</code> the position).</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<h2>🎨 Customize Your Flavor</h2>
+<ul>
+    <li><strong>Environment</strong>: Use <a href="https://docs.unity3d.com/Manual/class-Tilemap.html">Tilemaps</a> to design a room look.</li>
+    <li><strong>Find Assets</strong>: Look for "2D Dungeon Tileset" or "Cyberpunk Interior" assets to make your procedurally generated rooms feel like a real place.</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p>
+<h2>📚 Help & Research (Unity 6)</h2>
+<ul>
+    <li><a href="https://unity.com/resources/procedural-generation-best-practices">Procedural Generation Best Practices</a></li>
+    <li><a href="https://docs.unity3d.com/Manual/Tilemap-TilePalette.html">Unity 6: Enhanced Tile Palette Features</a></li>
+</ul>
+<p>&nbsp;</p>
+<hr />
+<p>&nbsp;</p></body></html>
